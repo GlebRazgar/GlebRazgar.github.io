@@ -2,7 +2,7 @@
 layout: default
 ---
 
-AI x Neurotech    I     Conquering the universe     I     Devoted to understanding as much about existence as possible
+Devoted to understanding as much about existence as possible
 
 <h2 class="section-title">Research</h2>
 
