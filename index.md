@@ -8,8 +8,6 @@ layout: default
   <img class="corner-neuron tr" src="/images/neuron-tr.webp" alt="">
 </div>
 
-<p class="tagline">Devoted to understanding as much about existence as possible</p>
-
 <h2 class="section-title">Wanderings</h2>
 
 <ol class="entry-list">

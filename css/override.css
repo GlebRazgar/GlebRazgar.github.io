@@ -243,11 +243,6 @@ a:focus {
   transform-origin: 52.8% 61.6%;
   transform: translate(-52.8%, -61.6%) rotate(20deg);
 }
-/* Home page tagline sits right under the site title */
-.tagline {
-  margin-top: -22px;
-}
-
 /* Phone-only neurons (hidden on desktop) */
 .neuron-gap,
 .footer-neuron {
