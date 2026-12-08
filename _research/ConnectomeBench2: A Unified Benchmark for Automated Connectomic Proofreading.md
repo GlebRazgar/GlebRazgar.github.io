@@ -8,6 +8,11 @@ layout: post
   <table>
     <tr>
       <td align="center">
+        Gleb Razgar<br>
+        MIT<br>
+        <a href="mailto:razgar@mit.edu">razgar@mit.edu</a>
+      </td>
+      <td align="center">
         Jeff Brown*<br>
         MIT<br>
         <a href="mailto:jffbrwn@mit.edu">jffbrwn@mit.edu</a>
@@ -15,11 +20,6 @@ layout: post
       <td align="center">
         Tim Farkas*<br>
         MIT
-      </td>
-      <td align="center">
-        Gleb Razgar<br>
-        MIT<br>
-        <a href="mailto:razgar@mit.edu">razgar@mit.edu</a>
       </td>
       <td align="center">
         Edward S. Boyden<br>

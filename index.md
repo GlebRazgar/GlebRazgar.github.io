@@ -22,6 +22,8 @@ Devoted to understanding as much about existence as possible
 {% endfor %}
 </ol>
 
+<div class="neuron-gap" aria-hidden="true"><img src="/images/neuron-hero.webp" alt=""></div>
+
 <h2 class="section-title">Posts</h2>
 
 <ol class="entry-list">
