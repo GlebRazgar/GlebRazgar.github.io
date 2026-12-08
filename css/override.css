@@ -265,11 +265,11 @@ a:focus {
   }
   .neuron-bg .corner-neuron.tl {
     left: auto;
-    right: -28px;
-    top: -28px;
+    right: -41px;
+    top: -41px;
     width: 128px;
     transform-origin: 50% 50%;
-    transform: scaleY(-1);
+    transform: scaleY(-1) rotate(30deg);
   }
   .tagline {
     margin-top: -22px;
@@ -281,9 +281,9 @@ a:focus {
   }
   .neuron-gap img {
     position: absolute;
-    right: -105px;
-    top: -150px;
-    height: 230px;
+    right: -38px;
+    top: -43px;
+    height: 115px;
     width: auto;
     max-width: none;
     transform: rotate(-20deg);
@@ -297,7 +297,7 @@ a:focus {
     display: block;
     position: absolute;
     right: 4px;
-    bottom: 4px;
+    bottom: 45px;
     height: 220px;
     width: auto;
     max-width: none;
