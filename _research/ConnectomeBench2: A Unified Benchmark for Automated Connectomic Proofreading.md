@@ -1,5 +1,6 @@
 ---
-title: "ConnectomeBench2: A Unified Benchmark for Automated Connectomic Proofreading"
+title: "A Unified Benchmark for Automated Connectomic Proofreading"
+short_title: "Automated Connectomic Proofreading"
 date: 2026-11-07
 layout: post
 ---

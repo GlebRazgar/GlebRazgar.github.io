@@ -42,7 +42,7 @@ Devoted to understanding as much about existence as possible
 {% assign sorted_research = site.research | sort: 'date' | reverse %}
 {% for research in sorted_research %}
   <li>
-    <a class="entry-title" href="{{ research.url }}">{{ research.title }}</a>
+    <a class="entry-title" href="{{ research.url }}">{{ research.short_title | default: research.title }}</a>
     <div class="entry-date">{{ research.date | date: "%B %d, %Y" }}</div>
   </li>
 {% endfor %}
