@@ -265,11 +265,14 @@ a:focus {
   }
   .neuron-bg .corner-neuron.tl {
     left: auto;
-    right: 12px;
-    top: 4px;
-    width: 64px;
+    right: -28px;
+    top: -28px;
+    width: 128px;
     transform-origin: 50% 50%;
     transform: scaleY(-1);
+  }
+  .tagline {
+    margin-top: -22px;
   }
   .neuron-gap {
     display: block;
