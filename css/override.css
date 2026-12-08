@@ -85,6 +85,7 @@ h1, h2, h3, h4, h5, h6 {
   background-color: transparent;
   background-image: none;
   box-shadow: none;
+  border-bottom: none;
 }
 
 .site-title {
@@ -258,6 +259,11 @@ a:focus {
   }
   .site-nav {
     display: none;
+  }
+  .site-title {
+    float: none;
+    display: block;
+    text-align: center;
   }
   .neuron-bg .hero-neuron,
   .neuron-bg .corner-neuron.tr {
