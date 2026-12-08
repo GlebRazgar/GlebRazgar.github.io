@@ -2,16 +2,22 @@
 layout: default
 ---
 
+<div class="neuron-bg" aria-hidden="true">
+  <img class="hero-neuron" src="/images/neuron-hero.webp" alt="">
+  <img class="corner-neuron tl" src="/images/neuron-small.webp" alt="">
+  <img class="corner-neuron tr" src="/images/neuron-tr.webp" alt="">
+</div>
+
 Devoted to understanding as much about existence as possible
 
-<h2 class="section-title">Research</h2>
+<h2 class="section-title">Wanderings</h2>
 
 <ol class="entry-list">
-{% assign sorted_research = site.research | sort: 'date' | reverse %}
-{% for research in sorted_research %}
+{% assign sorted_microblog = site.wanderings | where_exp: "entry", "entry.hidden != true" | sort: 'date' | reverse %}
+{% for entry in sorted_microblog %}
   <li>
-    <a class="entry-title" href="{{ research.url }}">{{ research.title }}</a>
-    <div class="entry-date">{{ research.date | date: "%B %d, %Y" }}</div>
+    <a class="entry-title" href="{{ entry.url }}">{{ entry.title }}</a>
+    <div class="entry-date">{{ entry.date | date: "%B %d, %Y" }}</div>
   </li>
 {% endfor %}
 </ol>
@@ -28,19 +34,14 @@ Devoted to understanding as much about existence as possible
 {% endfor %}
 </ol>
 
-<h2 class="section-title">Wanderings</h2>
+<h2 class="section-title">Research</h2>
 
 <ol class="entry-list">
-{% assign sorted_microblog = site.wanderings | where_exp: "entry", "entry.hidden != true" | sort: 'date' | reverse %}
-{% for entry in sorted_microblog %}
+{% assign sorted_research = site.research | sort: 'date' | reverse %}
+{% for research in sorted_research %}
   <li>
-    <a class="entry-title" href="{{ entry.url }}">{{ entry.title }}</a>
-    <div class="entry-date">{{ entry.date | date: "%B %d, %Y" }}</div>
+    <a class="entry-title" href="{{ research.url }}">{{ research.title }}</a>
+    <div class="entry-date">{{ research.date | date: "%B %d, %Y" }}</div>
   </li>
 {% endfor %}
 </ol>
-
-<!-- Added image below Posts section -->
-<div style="text-align: center; margin-top: 20px; margin-bottom: -20px;">
-  <img src="./images/first-neuron.jpg" alt="First Neuron" style="max-width: 30%; height: auto; border-radius: 10px; mix-blend-mode: multiply; display: block; margin: 10px auto -40px auto;">
-</div>

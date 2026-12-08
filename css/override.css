@@ -60,13 +60,14 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .section-title {
+  color: #2D5FD8;
   font-size: 1.8rem; /* Adjust the size as desired */
   margin-top: 1em; /* Optional: adds space above headings */
   margin-bottom: 0.2em;
 }
 
 body {
-  background-color: #fce5cd;
+  background-color: #F3EADE;
 }
 
 /* Responsive Images */
@@ -169,28 +170,96 @@ h1, h2, h3, h4, h5, h6 {
   grid-column: 1;
   grid-row: 1 / span 2;
 }
-.entry-list .entry-title {
+.entry-list .entry-title,
+.entry-list .entry-title:visited {
   grid-column: 2;
   grid-row: 1;
   font-size: 1.2rem;
   text-decoration: none;
+  color: #1C2238;
+}
+.entry-list .entry-title:hover,
+.entry-list .entry-title:focus {
+  color: #2D5FD8;
 }
 .entry-list .entry-date {
   grid-column: 2;
   grid-row: 2;
   margin: 0.15em 0 0 0;
   font-size: 0.85rem;
-  color: #888;
+  color: #C27F38;
 }
 
-/* Orange link color across the site */
+/* Blue link color across the site (matches duality.nexus) */
 a,
 a:visited {
-  color: #d2691e;
+  color: #2D5FD8;
 }
 a:hover,
 a:focus {
-  color: #a0521a;
+  color: #4F8CF7;
+}
+
+/* Home page neurons (same artwork and placement as duality.nexus) */
+.neuron-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  z-index: -1;
+  pointer-events: none;
+}
+.neuron-bg img {
+  position: absolute;
+  max-width: none;
+  user-select: none;
+}
+/* Bottom-left neuron, rising out of the corner with half of it off-screen */
+.neuron-bg .hero-neuron {
+  left: 0;
+  bottom: 4vh;
+  height: 58vh;
+  width: auto;
+  transform-origin: 50% 100%;
+  transform: translateX(-50%) rotate(10deg);
+}
+/* Small neuron, flipped, tucked into the top-left corner */
+.neuron-bg .corner-neuron.tl {
+  left: 100px;
+  top: 120px;
+  width: 190px;
+  height: auto;
+  transform-origin: 44.6% 46%;
+  transform: translate(-44.6%, -46%) scaleY(-1);
+}
+/* Top-right neuron, its cell body just inside the right edge */
+.neuron-bg .corner-neuron.tr {
+  left: calc(100% - 26px);
+  top: 340px;
+  width: auto;
+  height: 58vh;
+  transform-origin: 52.8% 61.6%;
+  transform: translate(-52.8%, -61.6%) rotate(20deg);
+}
+@media (max-width: 700px) {
+  .neuron-bg img {
+    opacity: 0.35;
+  }
+  .neuron-bg .hero-neuron {
+    height: 34vh;
+    bottom: 2vh;
+  }
+  .neuron-bg .corner-neuron.tl {
+    left: 64px;
+    top: 78px;
+    width: 120px;
+  }
+  .neuron-bg .corner-neuron.tr {
+    top: 225px;
+    height: 28vh;
+  }
 }
 
 /* Global scrollbar styling */
