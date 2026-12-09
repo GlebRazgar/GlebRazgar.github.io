@@ -220,18 +220,17 @@ a:focus {
   max-width: none;
   user-select: none;
 }
-/* Left neuron, half off-screen, its top level with the Research heading */
+/* Left neuron, half off-screen, resting just above the footer line */
 body {
   overflow-x: clip;
 }
-.neuron-research {
+.site-footer {
   position: relative;
-  height: 0;
 }
-.neuron-research img {
+.footer-neuron-left {
   position: absolute;
-  top: 0;
-  left: calc((100% - 100vw) / 2);
+  left: 0;
+  bottom: calc(100% + 34px);
   height: 43.5vh;
   width: auto;
   max-width: none;
@@ -287,7 +286,7 @@ body {
     margin-top: -1px;
   }
   .neuron-bg,
-  .neuron-research {
+  .footer-neuron-left {
     display: none;
   }
   /* Small neuron: just under the title line, just right of centre */
