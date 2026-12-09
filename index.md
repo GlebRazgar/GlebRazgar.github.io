@@ -8,8 +8,6 @@ layout: default
   <img class="corner-neuron tr" src="/images/neuron-tr.webp" alt="">
 </div>
 
-<div class="neuron-top" aria-hidden="true"><img src="/images/neuron-corner.webp" alt=""></div>
-
 <h2 class="section-title">Wanderings</h2>
 
 <ol class="entry-list">
