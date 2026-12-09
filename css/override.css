@@ -209,6 +209,9 @@ a:focus {
   width: 100%;
   height: 100vh;
   overflow: hidden;
+  /* Clip only sideways so neurons can hang below the first screen uncropped */
+  overflow-x: clip;
+  overflow-y: visible;
   z-index: -1;
   pointer-events: none;
 }
@@ -220,7 +223,7 @@ a:focus {
 /* Bottom-left neuron, rising out of the corner with half of it off-screen */
 .neuron-bg .hero-neuron {
   left: 0;
-  bottom: 3vh;
+  bottom: -5vh;
   height: 43.5vh;
   width: auto;
   transform-origin: 50% 100%;
