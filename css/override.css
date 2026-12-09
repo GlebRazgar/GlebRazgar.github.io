@@ -227,7 +227,7 @@ body {
 }
 .site-footer {
   position: relative;
-  border-top: none;
+  border-top: 1px solid #2D5FD8;
 }
 /* Space the contact rows like the GitHub / LinkedIn / X rows so they line up */
 .contact-list li + li {
@@ -241,7 +241,7 @@ body {
   position: absolute;
   top: -34px;
   left: calc((100% - 100vw) / 2);
-  height: 43.5vh;
+  height: 392px; /* fixed so it always ends just above the footer line */
   width: auto;
   max-width: none;
   transform-origin: 50% 100%;
