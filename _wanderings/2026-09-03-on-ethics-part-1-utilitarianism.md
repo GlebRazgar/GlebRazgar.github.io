@@ -1,5 +1,5 @@
 ---
-title: "On Ethics - Part 1 - Utilitarianism"
+title: "On Utilitarianism"
 date: 2026-09-03
 layout: post
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Connectomics: Modelling The Mind"
+title: "Modelling the Mind"
 date: 2025-03-01
 layout: post
 ---

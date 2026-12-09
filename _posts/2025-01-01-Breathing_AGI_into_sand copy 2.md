@@ -1,5 +1,5 @@
 ---
-title: "Breathing ASI Into Sand"
+title: "Breathing Intelligence into Sand"
 date: 2024-12-30
 layout: post
 ---

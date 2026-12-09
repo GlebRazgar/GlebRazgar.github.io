@@ -245,12 +245,13 @@ a:focus {
   transform: translate(-52.8%, -61.6%) rotate(20deg);
 }
 /* Phone-only neurons (hidden on desktop) */
+.neuron-top,
 .neuron-gap,
 .footer-neuron {
   display: none;
 }
 
-/* Phones: hide the menu, tuck the small neuron where it was, and move the
+/* Phones: hide the menu, put the small neuron under the title, and move the
    big neurons into the empty space between sections and in the footer */
 @media (max-width: 700px) {
   html,
@@ -264,18 +265,25 @@ a:focus {
     float: none;
     display: block;
     text-align: center;
+    font-size: 1.8rem;
   }
-  .neuron-bg .hero-neuron,
-  .neuron-bg .corner-neuron.tr {
+  .neuron-bg {
     display: none;
   }
-  .neuron-bg .corner-neuron.tl {
-    left: auto;
-    right: -41px;
-    top: -41px;
-    width: 128px;
-    transform-origin: 50% 50%;
-    transform: scaleY(-1) rotate(-30deg);
+  /* Small neuron: just under the title line, inside the right edge */
+  .neuron-top {
+    display: block;
+    position: relative;
+    height: 0;
+  }
+  .neuron-top img {
+    position: absolute;
+    top: -55px;
+    right: -11px;
+    width: 110px;
+    height: auto;
+    z-index: -1;
+    pointer-events: none;
   }
   .neuron-gap {
     display: block;
