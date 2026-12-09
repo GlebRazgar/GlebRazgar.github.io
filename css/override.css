@@ -227,6 +227,11 @@ body {
 }
 .site-footer {
   position: relative;
+  border-top: none;
+}
+/* Space the contact rows like the GitHub / LinkedIn / X rows so they line up */
+.contact-list li + li {
+  padding-top: 5px;
 }
 .neuron-research {
   position: relative;
