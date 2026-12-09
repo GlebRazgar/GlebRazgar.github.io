@@ -35,6 +35,8 @@ layout: default
 {% endfor %}
 </ol>
 
+<div class="neuron-research" aria-hidden="true"><img src="/images/neuron-tr.webp" alt=""></div>
+
 <h2 class="section-title">Research</h2>
 
 <ol class="entry-list">

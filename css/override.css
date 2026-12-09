@@ -220,17 +220,22 @@ a:focus {
   max-width: none;
   user-select: none;
 }
-/* Left neuron, half off-screen, resting just above the footer line */
+/* Left neuron, half off-screen, pinned to the boundary between Posts and
+   Research so it moves with that boundary as the lists grow */
 body {
   overflow-x: clip;
 }
 .site-footer {
   position: relative;
 }
-.footer-neuron-left {
+.neuron-research {
+  position: relative;
+  height: 0;
+}
+.neuron-research img {
   position: absolute;
-  left: 0;
-  bottom: calc(100% + 34px);
+  top: -34px;
+  left: calc((100% - 100vw) / 2);
   height: 43.5vh;
   width: auto;
   max-width: none;
@@ -252,7 +257,7 @@ body {
 .neuron-bg .corner-neuron.tr {
   left: auto;
   right: 16px;
-  top: calc(450px - 20.1vh);
+  top: calc(510px - 20.1vh);
   height: 32.6vh;
   width: auto;
   transform: scaleX(-1);
@@ -286,7 +291,7 @@ body {
     margin-top: -1px;
   }
   .neuron-bg,
-  .footer-neuron-left {
+  .neuron-research {
     display: none;
   }
   /* Small neuron: just under the title line, just right of centre */
