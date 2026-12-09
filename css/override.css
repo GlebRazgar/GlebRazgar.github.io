@@ -240,7 +240,7 @@ a:focus {
 }
 /* Top-right neuron, its cell body just inside the right edge */
 .neuron-bg .corner-neuron.tr {
-  left: calc(100% - 26px);
+  left: calc(100% - 90px);
   top: 340px;
   width: auto;
   height: 43.5vh;
