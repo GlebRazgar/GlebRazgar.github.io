@@ -4,6 +4,7 @@ layout: default
 
 <div class="neuron-bg" aria-hidden="true">
   <img class="corner-neuron tl" src="/images/neuron-small.webp" alt="">
+  <img class="corner-neuron tr" src="/images/neuron-hero.webp" alt="">
 </div>
 
 <div class="neuron-top" aria-hidden="true"><img src="/images/neuron-corner.webp" alt=""></div>
@@ -34,7 +35,6 @@ layout: default
 {% endfor %}
 </ol>
 
-<div class="neuron-posts" aria-hidden="true"><img src="/images/neuron-hero.webp" alt=""></div>
 <div class="neuron-research" aria-hidden="true"><img src="/images/neuron-tr.webp" alt=""></div>
 
 <h2 class="section-title">Research</h2>
