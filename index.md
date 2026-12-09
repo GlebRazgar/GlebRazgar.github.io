@@ -3,9 +3,9 @@ layout: default
 ---
 
 <div class="neuron-bg" aria-hidden="true">
-  <img class="hero-neuron" src="/images/neuron-hero.webp" alt="">
+  <img class="hero-neuron" src="/images/neuron-tr.webp" alt="">
   <img class="corner-neuron tl" src="/images/neuron-small.webp" alt="">
-  <img class="corner-neuron tr" src="/images/neuron-tr.webp" alt="">
+  <img class="corner-neuron tr" src="/images/neuron-hero.webp" alt="">
 </div>
 
 <div class="neuron-top" aria-hidden="true"><img src="/images/neuron-corner.webp" alt=""></div>
