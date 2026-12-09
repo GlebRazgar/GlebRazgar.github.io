@@ -275,7 +275,7 @@ a:focus {
   .neuron-bg {
     display: none;
   }
-  /* Small neuron: just under the title line, inside the right edge */
+  /* Small neuron: just under the title line, just right of centre */
   .neuron-top {
     display: block;
     position: relative;
@@ -284,7 +284,7 @@ a:focus {
   .neuron-top img {
     position: absolute;
     top: -25px;
-    right: -11px;
+    left: calc(50% + 12px);
     width: 110px;
     height: auto;
     z-index: -1;
