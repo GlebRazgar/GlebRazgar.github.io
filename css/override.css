@@ -243,9 +243,9 @@ a:focus {
   left: calc(100% - 90px);
   top: 340px;
   width: auto;
-  height: 43.5vh;
+  height: 32.6vh;
   transform-origin: 52.8% 61.6%;
-  transform: translate(-52.8%, -61.6%) rotate(20deg) scaleX(-1);
+  transform: translate(-52.8%, -61.6%) scaleX(-1);
 }
 /* Phone-only neurons (hidden on desktop) */
 .neuron-top,
