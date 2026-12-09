@@ -220,7 +220,7 @@ a:focus {
 /* Bottom-left neuron, rising out of the corner with half of it off-screen */
 .neuron-bg .hero-neuron {
   left: 0;
-  bottom: -3vh;
+  bottom: 3vh;
   height: 43.5vh;
   width: auto;
   transform-origin: 50% 100%;
@@ -242,7 +242,7 @@ a:focus {
   width: auto;
   height: 43.5vh;
   transform-origin: 52.8% 61.6%;
-  transform: translate(-52.8%, -61.6%) rotate(20deg);
+  transform: translate(-52.8%, -61.6%) rotate(20deg) scaleX(-1);
 }
 /* Phone-only neurons (hidden on desktop) */
 .neuron-top,
