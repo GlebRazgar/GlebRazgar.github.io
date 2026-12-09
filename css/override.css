@@ -220,14 +220,25 @@ a:focus {
   max-width: none;
   user-select: none;
 }
-/* Bottom-left neuron, rising out of the corner with half of it off-screen */
-.neuron-bg .hero-neuron {
-  left: 0;
-  bottom: -5vh;
+/* Left neuron, half off-screen, its top level with the Research heading */
+body {
+  overflow-x: clip;
+}
+.neuron-research {
+  position: relative;
+  height: 0;
+}
+.neuron-research img {
+  position: absolute;
+  top: 0;
+  left: calc((100% - 100vw) / 2);
   height: 43.5vh;
   width: auto;
-  transform-origin: 50% 100%;
+  max-width: none;
+  transform-origin: 50% 0;
   transform: translateX(-50%) rotate(10deg);
+  z-index: -1;
+  pointer-events: none;
 }
 /* Small neuron, flipped, tucked into the top-left corner */
 .neuron-bg .corner-neuron.tl {
@@ -275,7 +286,8 @@ a:focus {
   .first-section {
     margin-top: -1px;
   }
-  .neuron-bg {
+  .neuron-bg,
+  .neuron-research {
     display: none;
   }
   /* Small neuron: just under the title line, just right of centre */

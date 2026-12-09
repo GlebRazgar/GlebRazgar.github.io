@@ -3,7 +3,6 @@ layout: default
 ---
 
 <div class="neuron-bg" aria-hidden="true">
-  <img class="hero-neuron" src="/images/neuron-tr.webp" alt="">
   <img class="corner-neuron tl" src="/images/neuron-small.webp" alt="">
   <img class="corner-neuron tr" src="/images/neuron-hero.webp" alt="">
 </div>
@@ -35,6 +34,8 @@ layout: default
   </li>
 {% endfor %}
 </ol>
+
+<div class="neuron-research" aria-hidden="true"><img src="/images/neuron-tr.webp" alt=""></div>
 
 <h2 class="section-title">Research</h2>
 
