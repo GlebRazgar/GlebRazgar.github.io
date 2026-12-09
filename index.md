@@ -8,7 +8,9 @@ layout: default
   <img class="corner-neuron tr" src="/images/neuron-tr.webp" alt="">
 </div>
 
-<h2 class="section-title">Wanderings</h2>
+<div class="neuron-top" aria-hidden="true"><img src="/images/neuron-corner.webp" alt=""></div>
+
+<h2 class="section-title first-section">Wanderings</h2>
 
 <ol class="entry-list">
 {% assign sorted_microblog = site.wanderings | where_exp: "entry", "entry.hidden != true" | sort: 'date' | reverse %}
